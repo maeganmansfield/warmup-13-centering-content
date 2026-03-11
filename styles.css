@@ -1,0 +1,13 @@
+html{background-color: rgb(255, 237, 237);
+}
+
+.gold{color: gold;
+
+}
+
+.wrapper{background-color:cornflowerblue;margin:0 auto; max-width: 320px;
+
+}
+
+.site-header{background-color: darkturquoise;}
+.site-footer{background-color: aqua;}
